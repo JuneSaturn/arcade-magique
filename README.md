@@ -7,7 +7,7 @@ _**Magic Arcade**_ is a project featuring diverse minigame bundles.
 
 ## Games
 
-| Game | C/C++ | Playdate | GML | Web |
+| Game | [C/C++](https://github.com/JuneSaturn/arcade-magique-cpp) | [Playdate](https://github.com/JuneSaturn/arcade-magique-playdate) | GML | Web |
 |---|---|---|---|---|
 | Minesweeper | ✓ | Planned | On hold | On hold |
 | Old Maid | — | Planned | On hold | On hold |
