@@ -1,5 +1,5 @@
-# MAGIC ARCADE
-**L'ARCADE MAGIQUE**\
+# Magic Arcade
+**L'Arcade Magique**\
 **アーケードマジック**\
 **아케이드 매직**
 
