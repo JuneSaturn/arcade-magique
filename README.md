@@ -12,7 +12,7 @@ _**Magic Arcade**_ is a project featuring diverse minigame bundles. This is a si
 | Minesweeper | ⌛ PLANNED |
 | Old Maid | ⌛ PLANNED |
 | Snake | 🧪 TESTING |
-| Sudoku | ⌛ PLANNED |
+| Sudoku | 🛠️ WIP |
 
 ## Editions
 
