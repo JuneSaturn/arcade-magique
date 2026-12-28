@@ -7,12 +7,12 @@ _**Magic Arcade**_ is a project featuring diverse minigame bundles. This is a si
 
 ## Games
 
-| Game | [C/C++](https://github.com/JuneSaturn/arcade-magique-cpp) |
+| Game | [C](https://github.com/JuneSaturn/arcade-magique-cpp) |
 |---|---|
 | Minesweeper | ⌛ PLANNED |
 | Old Maid | ⌛ PLANNED |
-| Snake | 🧪 TESTING |
-| Sudoku | 🛠️ WIP |
+| Snake | ✅ AVAILABLE (pre-release v0.1.3) |
+| Sudoku | 🛠️ ONGOING |
 
 ## Editions
 
